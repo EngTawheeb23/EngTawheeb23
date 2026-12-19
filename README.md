@@ -73,7 +73,7 @@ My goal is to develop innovative technologies that solve meaningful problems, cr
 
 - **GitHub:** [@EngTawheeb23](https://github.com/EngTawheeb23)
 - **Hugging Face:** [@engtawheeb](https://huggingface.co/engtawheeb)
-- **LinkedIn:** [Connect with me]([eng-tawheeb-mohammed-255560447](https://www.linkedin.com/in/eng-tawheeb-mohammed-255560447))
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/eng-tawheeb-mohammed-255560447)
 
 ---
 
